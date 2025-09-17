@@ -1,0 +1,109 @@
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+  
+}
+
+.dice {
+  
+  text-align: center;
+  display: inline-block;
+
+}
+
+.game-logo{
+  display: inline-block;
+  height: 400px;
+  width: 80%;
+  
+  border-radius: 35px;
+  margin: auto;
+  
+
+}
+
+.btn-start{
+  font-family: 'Lobster', cursive;
+  font-weight: 300;
+  height: 50px;
+  
+  display: block;
+  width: 120px;
+  text-align: center;
+  margin: 30px auto 0 auto; 
+  border-radius: 10px;
+  box-shadow: 0 0 20px #eee;
+  border: none;
+  
+
+  background-image: linear-gradient(to right, #43C6AC 0%, #F8FFAE  51%, #43C6AC  100%);
+  cursor: pointer;
+}
+
+
+
+
+       
+        
+span{
+  color: white;
+  
+  font-size: 3rem;
+  
+}         
+
+
+
+.btn-start:hover {
+  background-position: right center; /* change the direction of the change here */
+  color: #FF003A;
+  text-decoration: none;
+ }
+          
+         
+
+body {
+  background-color: #393E46;
+  
+}
+
+h1 {
+  margin: 30px;
+  font-family: 'Lobster', cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 8rem;
+  color: #6DCDDB;
+  color: #FF003A;
+}
+
+p {
+  font-size: 2rem;
+  color: #6DCDDB;
+  font-family: 'Indie Flower', cursive;
+}
+
+img {
+  width: 80%;
+}
+
+footer {
+  margin-top: 5%;
+  color: #EEEEEE;
+  text-align: center;
+  font-family: 'Indie Flower', cursive;
+
+}
+.footer-wcm{
+  color: #FF003A;
+}
+
+
+@media (max-width: 768px) {
+  .btn-start {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+
+}
